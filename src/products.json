@@ -1,0 +1,639 @@
+[
+  {
+    "id": "rock-breaker-parts",
+    "name": "Rock breaker spare parts",
+    "cat": "Excavator & Mining Attachments",
+    "categoryGroup": "Rock Breaker Parts",
+    "price": "₹ 500",
+    "unit": "/Piece",
+    "minOrder": "1 Piece",
+    "views": [
+      {
+        "label": "Front View",
+        "src": "/rock-pad-front.jpg"
+      },
+      {
+        "label": "Back View",
+        "src": "/rock-pad-back.jpg"
+      },
+      {
+        "label": "Full Kit",
+        "src": "/rock-breaker-pads.jpg"
+      }
+    ],
+    "description": "Engineered specifically for heavy-duty hydraulic rock breakers and excavator hammers. These precision-cast polyurethane buffer pads absorb violent reciprocating shockwaves, prevent metal-to-metal housing friction, and significantly extend piston and cylinder service life in harsh quarrying and demolition conditions.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "High-Grade Cast Polyurethane (PU)"
+      },
+      {
+        "label": "Hardness",
+        "value": "90° - 95° Shore A"
+      },
+      {
+        "label": "Color",
+        "value": "Golden Yellow"
+      },
+      {
+        "label": "Tensile Strength",
+        "value": "> 45 MPa"
+      },
+      {
+        "label": "Tear Strength",
+        "value": "> 105 kN/m"
+      },
+      {
+        "label": "Operating Temperature",
+        "value": "-30°C to +90°C"
+      },
+      {
+        "label": "Thickness",
+        "value": "25 mm to 65 mm (Customizable)"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "Hydraulic Rock Breakers, Mining, Excavators"
+      },
+      {
+        "label": "Compatible Brands",
+        "value": "Soosan, Furukawa, Atlas Copco, Sandvik, JCB, Daemo"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India (Hyderabad, Telangana)"
+      }
+    ],
+    "features": [
+      "Eliminates destructive metal-to-metal contact inside breaker housing",
+      "Superior tear strength and high dynamic impact load capacity",
+      "Resistant to hydraulic oil, grease, abrasive rock dust, and moisture",
+      "Manufactured to precise OEM dimensions or custom drawing specifications"
+    ]
+  },
+  {
+    "id": "pu-buffer-pads",
+    "name": "PU Rock Breaker Buffer Pads",
+    "cat": "Wear & Damper Components",
+    "categoryGroup": "Rock Breaker Parts",
+    "price": "₹ 750",
+    "unit": "/Piece",
+    "minOrder": "2 Pieces",
+    "views": [
+      {
+        "label": "Front View",
+        "src": "/pu-buffer-pad.jpg"
+      },
+      {
+        "label": "Back View",
+        "src": "/pu-damper-back.jpg"
+      }
+    ],
+    "description": "High-resilience polyurethane damping blocks and buffer cushions designed to isolate impact vibration between breaker body and bracket. Features integrated compression relief grooves and heavy-duty steel inserts to withstand extreme cyclic loads in continuous mining operations.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Prepolymer Cast Elastomer"
+      },
+      {
+        "label": "Hardness",
+        "value": "92° ± 3 Shore A"
+      },
+      {
+        "label": "Color",
+        "value": "Safety Yellow"
+      },
+      {
+        "label": "Compression Set",
+        "value": "< 18% (at 70°C for 22h)"
+      },
+      {
+        "label": "Impact Resilience",
+        "value": "> 55%"
+      },
+      {
+        "label": "Insert Type",
+        "value": "Bonded Steel Mounting Bushings"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "Heavy-Duty Breaker Dampers, Quarry Equipment"
+      },
+      {
+        "label": "Compatible Models",
+        "value": "SB Series, HB Series, DMB Series"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "features": [
+      "Absorbs over 75% of transmitted vibration, protecting excavator booms",
+      "Engineered relief grooves prevent lateral bulge under maximum impact",
+      "Anti-fatigue polyurethane formulation outlasts rubber dampers by 3-5x",
+      "Precision threaded metal inserts for quick, secure bolt-on installation"
+    ]
+  },
+  {
+    "id": "screen-panels",
+    "name": "PU Modular Screen Panels",
+    "cat": "Screening Solutions",
+    "categoryGroup": "Screening & Dewatering",
+    "price": "₹ 1,200",
+    "unit": "/Piece",
+    "minOrder": "5 Pieces",
+    "views": [
+      {
+        "label": "Front View",
+        "src": "/pu-screen-panel.jpg"
+      },
+      {
+        "label": "Panel Angle",
+        "src": "/screen-panel-back.jpg"
+      }
+    ],
+    "description": "Interlocking polyurethane modular screen deck panels for vibrating screens, dewatering equipment, and mineral classification. Engineered with tapered non-blinding slotted apertures and high-integrity polyurethane construction to maximize screening throughput and resist severe slurry abrasion.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Premium Polyurethane Elastomer + Steel Reinforcement"
+      },
+      {
+        "label": "Aperture Sizes",
+        "value": "0.5 mm to 65 mm (Square, Slotted, Hexagonal)"
+      },
+      {
+        "label": "Hardness",
+        "value": "85° - 90° Shore A"
+      },
+      {
+        "label": "Standard Size",
+        "value": "305 mm x 305 mm (1ft x 1ft) & 305 mm x 610 mm"
+      },
+      {
+        "label": "Locking Type",
+        "value": "Pin & Sleeve, Snap-In, Bolted"
+      },
+      {
+        "label": "Open Area",
+        "value": "Up to 42% High Flow"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "Vibrating Screens, Iron Ore, Coal, Quarry Aggregates"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "features": [
+      "Self-relieving tapered apertures eliminate particle pegging and blinding",
+      "Internal high-tensile steel skeleton prevents deck sagging under heavy feed",
+      "Abrasion resistance outlasts wire mesh screens by 6x to 10x",
+      "Lightweight modular units reduce screen frame fatigue and power consumption"
+    ]
+  },
+  {
+    "id": "pu-coated-rollers",
+    "name": "Polyurethane Coated Rollers",
+    "cat": "Industrial Drive & Conveying",
+    "categoryGroup": "Industrial & Mining Wear",
+    "price": "₹ 2,400",
+    "unit": "/Piece",
+    "minOrder": "1 Piece",
+    "views": [
+      {
+        "label": "Full Roller View",
+        "src": "/pu-roller.jpg"
+      },
+      {
+        "label": "Drive Shaft & Keyway",
+        "src": "/pu-roller-side.jpg"
+      }
+    ],
+    "description": "Heavy-duty industrial drive and conveyor rollers coated with high-performance polyurethane vulcanized directly onto precision CNC-machined steel cores. Features precision-turned drive shaft journals with milled keyways, superior traction, non-marking contact, chemical resistance, and extreme cut resistance for conveyors, mining equipment, steel mills, and automated production lines.",
+    "specs": [
+      {
+        "label": "Coating Material",
+        "value": "Thermoset Cast Polyurethane Elastomer"
+      },
+      {
+        "label": "Core & Shaft Material",
+        "value": "EN8 / EN24 / Mild Steel / Stainless Steel"
+      },
+      {
+        "label": "Color",
+        "value": "Industrial Red / Custom Durometer Colors"
+      },
+      {
+        "label": "Hardness Range",
+        "value": "70° Shore A to 95° Shore A / 75° Shore D"
+      },
+      {
+        "label": "Roller Diameter",
+        "value": "50 mm to 450 mm (Custom Built)"
+      },
+      {
+        "label": "Face Length",
+        "value": "100 mm to 2500 mm"
+      },
+      {
+        "label": "Shaft Configuration",
+        "value": "CNC Stepped Journal with Milled Keyway & Thread"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "Belt Conveyors, Mining, Material Handling, Printing & Steel Slitting"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India (Hyderabad, Telangana)"
+      }
+    ],
+    "features": [
+      "Chemical bonding between PU and steel core prevents delamination under load",
+      "High coefficient of friction ensures positive belt drive without slipping",
+      "Non-marking surface protects delicate finished products and conveyor belts",
+      "Re-coating and re-grinding services available for existing metal cores"
+    ]
+  },
+  {
+    "id": "pu-belt-scraper",
+    "name": "Polyurethane Conveyor Belt Scraper",
+    "cat": "Conveyor Cleaning Systems",
+    "categoryGroup": "Industrial & Mining Wear",
+    "price": "₹ 1,450",
+    "unit": "/Piece",
+    "minOrder": "1 Piece",
+    "views": [
+      {
+        "label": "Front View",
+        "src": "/pu-scraper-front.jpg"
+      },
+      {
+        "label": "Back View",
+        "src": "/pu-scraper-back.jpg"
+      }
+    ],
+    "description": "Heavy-duty primary and secondary polyurethane belt cleaner blades engineered for high-speed bulk material conveyors in mining, cement, ports, and power plants. Cast from ultra-wear resistant polyurethane to ensure continuous carryback removal without belt scoring.",
+    "specs": [
+      {
+        "label": "Blade Material",
+        "value": "Ultra High Wear Polyurethane (PU)"
+      },
+      {
+        "label": "Hardness",
+        "value": "85° - 90° Shore A"
+      },
+      {
+        "label": "Mounting Track",
+        "value": "Extruded Anodized Aluminum / Galvanized Steel"
+      },
+      {
+        "label": "Blade Width",
+        "value": "450 mm to 2200 mm (Belt Width Specific)"
+      },
+      {
+        "label": "Blade Height",
+        "value": "180 mm to 260 mm"
+      },
+      {
+        "label": "Belt Speed",
+        "value": "Up to 5.0 m/s"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "Belt Conveyors, Mining, Cement, Coal Handling"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "features": [
+      "Beveled scraping profile ensures constant, uniform contact with conveyor belt",
+      "Integrated slotted aluminum track allows swift, slide-in blade replacements",
+      "Zero damage to belt top cover, cold vulcanized joints, or mechanical splices",
+      "High thermal stability and low coefficient of friction prevent heat degradation"
+    ]
+  },
+  {
+    "id": "pu-hydrocyclone",
+    "name": "Polyurethane Hydrocyclone Cone & Liner",
+    "cat": "Mineral Separation & Dewatering",
+    "categoryGroup": "Screening & Dewatering",
+    "price": "₹ 3,200",
+    "unit": "/Piece",
+    "minOrder": "1 Piece",
+    "views": [
+      {
+        "label": "Front View",
+        "src": "/pu-hydrocyclone-front.jpg"
+      },
+      {
+        "label": "Internal View",
+        "src": "/pu-hydrocyclone-back.jpg"
+      }
+    ],
+    "description": "Precision-molded cast polyurethane hydrocyclone cone assemblies engineered for solid-liquid slurry classification, desliming, and sand washing. Manufactured with premium prepolymers to resist extreme fine-particle slurry erosion in gold, iron ore, coal, and aggregate plants.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Hydrolysis-Resistant Cast Polyurethane"
+      },
+      {
+        "label": "Hardness",
+        "value": "88° - 92° Shore A"
+      },
+      {
+        "label": "Cone Diameter",
+        "value": "50 mm to 650 mm (Custom Sized)"
+      },
+      {
+        "label": "Inlet Geometry",
+        "value": "Involute / Tangential Feed Inlet"
+      },
+      {
+        "label": "Tensile Strength",
+        "value": "> 48 MPa"
+      },
+      {
+        "label": "Flange Standard",
+        "value": "ANSI / DIN Compatible Flanges"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "Mineral Classification, Dewatering, Sand Washing"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "features": [
+      "Outlasts rubber and Ni-Hard metallic hydrocyclone liners by 3x to 5x",
+      "Smooth precision-cast inner vortex profile maximizes classification sharpness",
+      "Lightweight modular sections enable rapid on-site replacement with zero lifting cranes",
+      "Excellent resistance to acidic mineral slurries and harsh process chemicals"
+    ]
+  },
+  {
+    "id": "pu-wear-sheet",
+    "name": "Polyurethane Wear Sheets & Liners",
+    "cat": "Wear & Impact Protection",
+    "categoryGroup": "Industrial & Mining Wear",
+    "price": "₹ 2,800",
+    "unit": "/Sheet",
+    "minOrder": "1 Sheet",
+    "views": [
+      {
+        "label": "Front View",
+        "src": "/pu-sheet-front.jpg"
+      },
+      {
+        "label": "Back View",
+        "src": "/pu-sheet-back.jpg"
+      }
+    ],
+    "description": "Heavy-duty cast polyurethane wear liner plates with molded countersunk bolt apertures. Built to absorb devastating rock impact and abrasive sliding wear in chutes, hoppers, bins, transfer towers, and dump truck beds across mining and aggregate handling facilities.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "High-Load Polyurethane (PU) Compound"
+      },
+      {
+        "label": "Hardness",
+        "value": "90° ± 3 Shore A"
+      },
+      {
+        "label": "Standard Thickness",
+        "value": "10 mm, 15 mm, 20 mm, 25 mm, 50 mm"
+      },
+      {
+        "label": "Sheet Dimensions",
+        "value": "1000 x 2000 mm, 1200 x 2400 mm, Custom Cut"
+      },
+      {
+        "label": "Fastening Type",
+        "value": "Counter-Sunk Bolt Holes / Steel Backing"
+      },
+      {
+        "label": "Operating Temperature",
+        "value": "-35°C to +85°C"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "Hopper Lining, Chute Lining, Silos, Feeder Trays"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "features": [
+      "Drastically dampens impact noise and structural vibration in material transfer chutes",
+      "Low friction surface eliminates material hanging, bridging, and sticky caking",
+      "Recessed counter-sunk apertures protect bolt fasteners from abrasive rock contact",
+      "Flexible yet indestructible under repetitive high-tonnage aggregate drops"
+    ]
+  },
+  {
+    "id": "m-sand-dewatering",
+    "name": "M-Sand Polyurethane Dewatering Screen",
+    "cat": "Aggregate Dewatering",
+    "categoryGroup": "Screening & Dewatering",
+    "price": "₹ 1,450",
+    "unit": "/Piece",
+    "minOrder": "4 Pieces",
+    "views": [
+      {
+        "label": "Front View",
+        "src": "/pu-dewatering-front.jpg"
+      },
+      {
+        "label": "Back View",
+        "src": "/pu-dewatering-back.jpg"
+      }
+    ],
+    "description": "Fine aperture polyurethane dewatering screen panels engineered for high-frequency vibrating screens in M-Sand (manufactured sand) and aggregate washing plants. Features tapered self-relieving slot openings that prevent blinding, optimize water drainage, and ensure high throughput.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "High-Rebound Wear-Resistant Polyurethane"
+      },
+      {
+        "label": "Aperture Type",
+        "value": "Continuous Slotted (0.3 mm to 2.5 mm)"
+      },
+      {
+        "label": "Hardness",
+        "value": "85° - 90° Shore A"
+      },
+      {
+        "label": "Panel Size",
+        "value": "305 x 305 mm (12 x 12 in) / 305 x 610 mm"
+      },
+      {
+        "label": "Frame Reinforcement",
+        "value": "Embedded High-Tensile Steel Wire Skeleton"
+      },
+      {
+        "label": "Interlocking Type",
+        "value": "Pin and Leg / Snap-Fit Modular Locking"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "M-Sand Washing, Slurry Dewatering, Coal Screening"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "features": [
+      "Tapered trapezoidal slots prevent stone trapping and aperture blinding",
+      "High open area ratio maximizes slurry dewatering and moisture removal",
+      "Internal steel skeleton prevents sagging and distortion under heavy sand load",
+      "Quick snap-in modular replacement without dismantling entire screen deck"
+    ]
+  },
+  {
+    "id": "pu-cyclone-spigot",
+    "name": "Polyurethane Hydrocyclone Apex / Spigot Nozzle",
+    "cat": "Mineral Separation & Dewatering",
+    "categoryGroup": "Screening & Dewatering",
+    "price": "₹ 1,850",
+    "unit": "/Piece",
+    "minOrder": "2 Pieces",
+    "views": [
+      {
+        "label": "Studio Product View",
+        "src": "/pu-cyclone-spigot.jpg"
+      },
+      {
+        "label": "Internal Vortex View",
+        "src": "/pu-hydrocyclone-back.jpg"
+      }
+    ],
+    "description": "Heavy-duty cast polyurethane hydrocyclone apex nozzle (spigot / discharge cone) engineered for the underflow discharge orifice of industrial slurry hydrocyclones. Specially formulated with ultra-high abrasion resistant polyurethane elastomer to withstand extreme slurry velocity, grit cavitation, and aggressive particle wear in M-Sand washing plants and mineral beneficiation circuits.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "High-Performance Cast Polyurethane Elastomer"
+      },
+      {
+        "label": "Hardness",
+        "value": "90° - 95° Shore A (High Slurry Abrasion Grade)"
+      },
+      {
+        "label": "Color",
+        "value": "Industrial Safety Red / Orange"
+      },
+      {
+        "label": "Discharge Aperture (ID)",
+        "value": "25 mm to 120 mm (Custom Bore Diameters)"
+      },
+      {
+        "label": "Inlet Collar",
+        "value": "Heavy-Duty Flanged Collar for Clamp or Bolted Fitment"
+      },
+      {
+        "label": "Tensile Strength",
+        "value": "> 50 MPa"
+      },
+      {
+        "label": "Tear Strength",
+        "value": "> 115 kN/m"
+      },
+      {
+        "label": "Operating Temperature",
+        "value": "-20°C to +85°C"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "Hydrocyclone Underflow Discharge, M-Sand Washing, Slurry Desliming"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India (Hyderabad, Telangana)"
+      }
+    ],
+    "features": [
+      "Extreme slurry abrasion resistance outlasting rubber and metallic alloy spigots by 4x to 8x",
+      "Precision-molded smooth inner vortex angle ensures stable conical spray and sharp cut-point",
+      "Reinforced heavy-duty mounting flange prevents slurry leakage and resists hydraulic surge pressure",
+      "High chemical and cavitation resilience under continuous heavy sand slurry processing"
+    ]
+  },
+  {
+    "id": "pu-dewatering-deck-assembly",
+    "name": "Polyurethane Dewatering Screen Deck Assembly",
+    "cat": "Screening & Dewatering Systems",
+    "categoryGroup": "Screening & Dewatering",
+    "price": "₹ 18,500",
+    "unit": "/Set",
+    "minOrder": "1 Set",
+    "views": [
+      {
+        "label": "Full Deck Assembly",
+        "src": "/pu-dewatering-deck-system.jpg"
+      },
+      {
+        "label": "Modular Panel Detail",
+        "src": "/pu-dewatering-front.jpg"
+      }
+    ],
+    "description": "Complete heavy-duty polyurethane dewatering screen deck assembly engineered for high-frequency vibrating screens in M-Sand washing plants, mineral classification, and tailings recovery. Includes precision slotted polyurethane modular panels, upright side wear liners to eliminate frame abrasion and slurry spillover, and a longitudinal central dividing weir for dual-channel slurry flow optimization.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Cast Polyurethane Elastomer + Embedded High-Tensile Steel Wire Framework"
+      },
+      {
+        "label": "Hardness",
+        "value": "85° - 90° Shore A (High Rebound & Slurry Wear Resistant)"
+      },
+      {
+        "label": "Aperture Size",
+        "value": "0.3 mm to 2.5 mm (Slotted Dewatering Profile)"
+      },
+      {
+        "label": "Deck Dimensions",
+        "value": "Customized to fit all Screen Sizes (e.g., 1.2m x 2.4m, 1.5m x 3.0m, 1.8m x 3.6m)"
+      },
+      {
+        "label": "System Inclusions",
+        "value": "Slotted PU Panels, Vertical Side Wear Skirts, Center Divider Weir, Fasteners"
+      },
+      {
+        "label": "Open Area Ratio",
+        "value": "Up to 38% High-Drainage Area"
+      },
+      {
+        "label": "Mounting Type",
+        "value": "Countersunk Bolted / Pin & Sleeve Stringer Fitment"
+      },
+      {
+        "label": "Usage / Application",
+        "value": "M-Sand Dewatering Screens, High Frequency Screens, Tailings Recovery"
+      },
+      {
+        "label": "Compatible OEM Screens",
+        "value": "Puzzolana, Propel, Terex, Metso, McLanahan, Hailstone"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India (Hyderabad, Telangana)"
+      }
+    ],
+    "features": [
+      "Integrated system with modular deck panels, upright side liners, and central flow divider",
+      "Tapered non-blinding slotted openings maximize slurry drainage and water recovery",
+      "Vertical side wear skirts isolate structural steel side plates from abrasive rock wash",
+      "Independent modular panels allow localized zone replacement without discarding whole deck",
+      "Absorbs dynamic screen vibrations, lowering noise levels and extending bearing service life"
+    ]
+  }
+]

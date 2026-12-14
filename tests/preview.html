@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Local responsive review</title>
+  <meta name="robots" content="noindex">
+  <style>
+    body {display:flex;gap:16px;background:#ccc;margin:10px}
+    iframe {height:calc(100vh - 20px);flex:none;border:0;background:white}
+  </style>
+</head>
+<body>
+  <style>
+    .wide {display:none;transform-origin:0 0;transform:scale(.55);height:1280px}
+    .wide:target {display:block}
+    .wide:target ~ iframe {display:none}
+  </style>
+  <iframe class="wide" id="desktop" width="1440" title="Desktop catalog" src="/"></iframe>
+  <iframe class="wide" id="detail" width="1440" title="Desktop product" src="/products/pu-coated-rollers/"></iframe>
+  <iframe width="390" title="Mobile catalog" src="/"></iframe>
+  <iframe width="375" title="Mobile product" src="/products/pu-buffer-pads/"></iframe>
+  <iframe width="635" title="Small tablet homepage" src="/home/"></iframe>
+</body>
+</html>
