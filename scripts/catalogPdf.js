@@ -20,13 +20,18 @@ export async function catalogPdf(products) {
     const command=process.env.PYTHON || (process.platform==="win32"?"python":"python3");
     const proc=spawn(command,["-X","utf8","scripts/render_catalog.py"],{windowsHide:true});
     const output=[],errors=[];
+    let inputError;
     proc.stdout.on("data",chunk=>output.push(chunk));
     proc.stderr.on("data",chunk=>errors.push(chunk));
     proc.on("error",reject);
-    proc.stdin.on("error",reject);
-    proc.on("close",code=>{
-      if(code===0) resolve(Buffer.concat(output));
-      else reject(Error("Catalog PDF generation failed. "+Buffer.concat(errors).toString()));
+    // An early Python exit can close stdin before its traceback reaches Node.
+    proc.stdin.on("error",error=>{inputError=error});
+    proc.on("close",(code,signal)=>{
+      if(code!==0) {
+        const detail=Buffer.concat(errors).toString().trim() || signal || "exit code "+code;
+        reject(Error("Catalog PDF generation failed. "+detail));
+      } else if(inputError) reject(inputError);
+      else resolve(Buffer.concat(output));
     });
     proc.stdin.end(JSON.stringify(pages));
   });

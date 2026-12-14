@@ -1,0 +1,4 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "python3 -m venv .local/pdf-env && .local/pdf-env/bin/python -m pip install -r scripts/requirements.txt && PYTHON=.local/pdf-env/bin/python npm run build"
+}
